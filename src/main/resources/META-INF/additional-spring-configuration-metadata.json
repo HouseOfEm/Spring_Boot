@@ -1,0 +1,8 @@
+{
+  "properties": [
+    {
+      "name": "stripe.apiUrl",
+      "type": "java.lang.String",
+      "description": "Description for stripe.apiUrl."
+  }
+] }

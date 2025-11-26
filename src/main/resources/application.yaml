@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: store
+stripe:
+  api-url: https://api.stripe.com
+  timeout: 1000
+  enabled: true
+  supported-currencies: USD, EUR, GBP
+payment-gateway: paypal
+mail-server-settings:
+  host: http://smtp.gmail.com
+  port: 5761
